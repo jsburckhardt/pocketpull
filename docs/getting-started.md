@@ -33,11 +33,9 @@ binary matching the collection host's architecture.
 
 ## Install a release
 
-> **Status:** no pocketpull release has been published yet. Packaging, the
-> installer and release publication are tested locally against fake release
-> downloads and a fake `gh`; the first real release exists only after the owner
-> merges the first Release Please PR (see [Releases](development/ci-cd.md#releases)). Until then
-> `install.sh` fails; build from source as shown above.
+Releases are published on
+[GitHub Releases](https://github.com/jsburckhardt/pocketpull/releases), starting
+with `v1.0.0`; see [Releases](development/ci-cd.md#releases) for how they are cut.
 
 ## Installing a release
 

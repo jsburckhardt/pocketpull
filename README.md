@@ -7,8 +7,7 @@ be run by cron.
 ## Quickstart
 
 Install the latest Linux amd64/arm64 release into `~/.local/bin` (review the
-script first; no release is published yet, so
-[build from source](docs/getting-started.md#build-from-source) until then):
+script first):
 
 ```sh
 curl -fsSL --proto '=https' -o install.sh \
