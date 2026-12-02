@@ -155,6 +155,5 @@ Until it succeeds the release stays a draft, or, for an already published
 release, the missing assets are listed in the failure.
 
 Locally tested here: packaging, publication logic against a fake `gh`, the
-Release Please policy and workflow lint. GitHub-hosted runs, the first release
-PR and the first published release are only evidenced by the real runs after
-the owner merges them; none is claimed yet.
+Release Please policy and workflow lint. GitHub-hosted CI and release runs are
+the evidence for real publication; `v1.0.0` was published this way.
